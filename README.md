@@ -72,6 +72,11 @@ ResFinder Makhanda addresses these challenges by providing a centralised platfor
 
 ## Database Design
 
+### Entity Relationship Diagram
+
+![ResFinder Makhanda ERD](documentation/ERD.png)
+
+
 The application uses a relational database consisting of four tables:
 
 | Table | Purpose |
@@ -286,6 +291,8 @@ It is not affiliated with Rhodes University or any accommodation accreditation a
 All seeded properties are fictional and are not available for actual rental. Platform approval does not constitute university accreditation.
 
 The application is intended for demonstration purposes and is not production-ready.
+
+
 
 ## Author
 
